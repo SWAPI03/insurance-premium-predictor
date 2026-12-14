@@ -24,7 +24,7 @@ def health_check():
 
 
 @app.post('/predict', response_model=PredictionResponse)
-def predict_premiunm(data: UserInput):
+def predict_premium(data: UserInput):
 
     user_input = {
         'bmi' : data.bmi,
